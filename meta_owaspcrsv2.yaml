@@ -1,0 +1,6 @@
+name: "OWASP CRS v2"
+vendor_id: "owaspcrsv2"
+version: "2.2.9"
+enabled: 1
+update_url: "https://updates.configserver.com/modsec-crs/v2/owasp-modsecurity-crs-v2.conf"
+description: "OWASP Core Rule Set v2 – Stable for ModSecurity 2.x (CentOS 7)"
